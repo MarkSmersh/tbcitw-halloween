@@ -1,0 +1,6 @@
+{
+  "parent": "tbcitwhalloween:item/the_brick_of_sukuna",
+  "textures": {
+    "layer0": "tbcitwhalloween:item/the_brick_of_sukuna_pulling_0"
+  }
+}

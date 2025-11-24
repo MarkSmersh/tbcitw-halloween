@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "#": {
+      "item": "minecraft:netherite_ingot"
+    },
+    "X": {
+      "item": "minecraft:string"
+    }
+  },
+  "pattern": [" #X", "# X", " #X"],
+  "result": {
+    "item": "tbcitwhalloween:the_brick_of_sukuna"
+  },
+  "show_notification": true
+}
